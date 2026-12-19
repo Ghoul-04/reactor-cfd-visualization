@@ -1,0 +1,4 @@
+node_modules/
+*.rendering.mp4
+.DS_Store
+Thumbs.db
