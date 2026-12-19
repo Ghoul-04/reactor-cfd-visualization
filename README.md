@@ -6,6 +6,12 @@ The turbulent reactor reaches a mixing-cup conversion of **0.792**. The segregat
 
 ![Turbulent reactor with a longitudinal cutaway, a reaction-rate scale and three radial sections](images/3d_turbulent_rate.png)
 
+## Classroom use
+
+- [Open the student view](https://ghoul-04.github.io/reactor-cfd-visualization/). On a phone, tap **Play** and switch between **Turbulent**, **Laminar** and **Compare**. Drag to rotate the tube, pinch to zoom or tap a field to inspect it. The three-dot menu contains exports and model checks.
+- [Open presentation mode](https://ghoul-04.github.io/reactor-cfd-visualization/#present) on a laptop. Select **QR** to display the student link. The video button plays either movie on demand. Press **P** to toggle presentation mode or **F** for fullscreen. The same presentation controls are available in the downloaded HTML, with the videos supplied separately.
+- If the external 3-D library cannot load on campus Wi-Fi, follow the link to the [self-contained edition](https://ghoul-04.github.io/reactor-cfd-visualization/offline/reactor-offline.html). The maps and plots can run without WebGL 2.
+
 ## Open the visualization
 
 - **Offline** — Save [reactor-offline.html](offline/reactor-offline.html) and double-click it. The single file embeds Three.js r170, OrbitControls, the two fonts, colour tables, CSS and application code. System fonts provide fallbacks. No server or internet connection is required.
